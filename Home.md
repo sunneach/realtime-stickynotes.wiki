@@ -13,6 +13,6 @@ it felt natural to use web sockets for that rather than the Comet' long poll app
 3. [analyze the incoming request on the server](https://github.com/sunneach/realtime-stickynotes/wiki/analyze_request)
 4. [initiate websocket session](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws_session)
 5. [serve static files](https://github.com/sunneach/realtime-stickynotes/wiki/serve_static)
-6. [serve websocket request]([serve static files](https://github.com/sunneach/realtime-stickynotes/wiki/serve_ws_request))
+6. [serve websocket request](https://github.com/sunneach/realtime-stickynotes/wiki/serve_ws_request)
 
 
