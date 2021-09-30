@@ -1,3 +1,6 @@
-### start mochiweb
-### analyze request
-### serve static
+1. ### [start mochiweb](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server)
+2. ### [initiate ws](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws)
+3. ### [analyze request](https://github.com/sunneach/realtime-stickynotes/wiki/analyze-request)
+4. ### [initiate websocket session](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws_session)
+5. ### [serve static files](https://github.com/sunneach/realtime-stickynotes/wiki/serve_static_files)
+6. ### [serve websocket request](https://github.com/sunneach/realtime-stickynotes/wiki/serve_ws_request)
