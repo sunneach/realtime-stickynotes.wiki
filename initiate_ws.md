@@ -33,5 +33,5 @@ To send a text 'hello' using this websocket, we use
     ws.send('hello');
 ```
 
-[home](https://github.com/sunneach/realtime-stickynotes/wiki/home)
-[ <- ](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server) [ -> ](https://github.com/sunneach/realtime-stickynotes/wiki/analyze_request)
+
+[ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server) [home](https://github.com/sunneach/realtime-stickynotes/wiki/home) [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/analyze_request)
