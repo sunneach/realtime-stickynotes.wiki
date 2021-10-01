@@ -19,3 +19,5 @@ Mochiweb gives us
     Mod:reply(All, ReplyChannel),
     ReentryWs(self()).
 ```
+
+#### [ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server) &nbsp; &nbsp; &nbsp;       [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/analyze-request)
