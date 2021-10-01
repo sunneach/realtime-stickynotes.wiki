@@ -12,7 +12,7 @@ port = (_port == undefined) ? 80 :_port;
 ... snip
 ```
 
-Then the found value (we have set it to 5001 ininially) is used for websocket connection:
+Then the found value (we have set it to 5001 initially) is used for websocket connection:
 
 ```javascript
     const ws = new WebSocket('ws://localhost:' 
