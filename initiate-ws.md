@@ -3,13 +3,8 @@ The following javascript code is responsible for websocket initialization.
 In the file `application.js`, the following parses the port number out of the connected URL:
 
 ```javascript
-
-... snip
-
 var _port = window.location.href.split('/')[2].split(':')[1];
 port = (_port == undefined) ? 80 :_port;
-
-... snip
 ```
 
 Then the found value (we have set it to 5001 initially) is used for websocket connection:
