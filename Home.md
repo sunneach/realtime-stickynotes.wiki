@@ -9,10 +9,10 @@ it felt natural to use web sockets for that rather than the Comet' long poll app
 ## The plan
 
 1. [start the mochiweb server](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server)
-2. [initiate a websocket connection to mochiweb on the browser](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws)
-3. [analyze the incoming request on the server](https://github.com/sunneach/realtime-stickynotes/wiki/analyze_request)
-4. [initiate websocket session](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws_session)
-5. [serve static files](https://github.com/sunneach/realtime-stickynotes/wiki/serve_static)
-6. [serve websocket request](https://github.com/sunneach/realtime-stickynotes/wiki/serve_ws_request)
+2. [initiate a websocket connection to mochiweb on the browser](https://github.com/sunneach/realtime-stickynotes/wiki/initiate-ws)
+3. [analyze the incoming request on the server](https://github.com/sunneach/realtime-stickynotes/wiki/analyze-request)
+4. [initiate websocket session](https://github.com/sunneach/realtime-stickynotes/wiki/initiate-ws-session)
+5. [serve static files](https://github.com/sunneach/realtime-stickynotes/wiki/serve-static)
+6. [serve websocket request](https://github.com/sunneach/realtime-stickynotes/wiki/serve-ws-request)
 
 
