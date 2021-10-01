@@ -2,8 +2,8 @@
 
 ## How does the realtime stickynotes app work?
 
-The original application by Beebole requires all to refresh the browser to see the changes.
-It uses AJAX with HTTP get or post requests. I always wanted to add real time pushes to it, and
+The original application by Beebole requires other connected clients to refresh the browser to see the changes.
+It uses AJAX with HTTP GET or POST requests. I always wanted to add real time pushes to it, and
 it felt natural to use web sockets for that rather than the Comet' long poll approach.
 
 ## The plan
