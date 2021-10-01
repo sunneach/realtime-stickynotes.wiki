@@ -14,4 +14,4 @@ Here:
 *  the port 5001 was set for the mochiweb to listen to;
 *  the callback `http_handler` is set to deal with incoming requests.
 
-####  [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws)
+####  [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/initiate-ws)
