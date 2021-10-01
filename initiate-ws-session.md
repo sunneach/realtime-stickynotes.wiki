@@ -20,4 +20,4 @@ Mochiweb gives us
     ReentryWs(self()).
 ```
 
-#### [ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/start-the-mochiweb-web-server) &nbsp; &nbsp; &nbsp;       [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/analyze-request)
+#### [ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/analyze-request) &nbsp; &nbsp; &nbsp;       [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/serve-static-files)
