@@ -21,3 +21,5 @@ so the `Mod` for now will be equal to the `note_handler`:
   const ws = new WebSocket('ws://localhost:' 
      + port + '/websocket/note_handler');
 ```
+
+####  [ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/serve-static-files)&nbsp; &nbsp; &nbsp;       [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp; 
