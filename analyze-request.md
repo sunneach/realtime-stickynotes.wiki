@@ -9,7 +9,7 @@ http_handler(Request) ->
     RequestMethod = mochiweb_request:get(method, Request),
     process_request(RequestMethod, Request).
 ```
-** we are interested only in GET requests:
+we are interested only in GET requests:
 ```erlang
 process_request('GET', Request) ->
     IsWebsocketRequest = is_a_websocket_request(Request),
