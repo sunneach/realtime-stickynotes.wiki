@@ -4,6 +4,6 @@ The realtime stickynotes app is responsible for three types of requests:
 * websocket initialization
 * the websocket request itself
 
-...WORK_IN_PROGRESS...
+#...WORK_IN_PROGRESS...
 
 #### [ Previous page ](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws) &nbsp; &nbsp; &nbsp;       [Home](https://github.com/sunneach/realtime-stickynotes/wiki/home) &nbsp; &nbsp; &nbsp;      [ Next page ](https://github.com/sunneach/realtime-stickynotes/wiki/initiate_ws_session)
